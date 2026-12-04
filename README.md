@@ -1,3 +1,20 @@
+<div align="center">
+
+# Hi there, I'm Drushti Borate 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Data+Analytics+%26+Business+Intelligence;Full+Stack+Development;Exploring+System+Design;Building+Intelligent+Solutions" alt="Typing SVG" />
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drushti-borate/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Drushti-Borate)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Drushti-Borate&label=Profile%20Views&color=0e75b6&style=flat)
+
+</div>
+
+---
+
 # 💫 About Me:
 🤖 AI & Machine Learning Enthusiast<br><br>🏗️ Exploring System Design & Scalable Applications<br><br>📊 Passionate about Data Analytics and Business Intelligence<br><br>💻 Building projects that combine intelligence, data and software.
 
